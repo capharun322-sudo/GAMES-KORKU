@@ -6,7 +6,7 @@ setup(
     options={
         "build_apps": {
             "include_patterns": ["assets/*", "sounds/*", "monster.npz", "monster2.npz"],
-            "gui_apps": {"Malikane": "main.py"},
+            "console_apps": {"Malikane": "main.py"},
             "plugins": ["pandagl", "p3openal_audio"],
             "platforms": ["win_amd64"],
             "requirements_path": "requirements.txt",
